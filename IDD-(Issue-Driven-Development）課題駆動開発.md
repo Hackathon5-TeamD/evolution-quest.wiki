@@ -40,6 +40,7 @@ issue画面の右メニュー
 ### PullRequest時に
 プルリクをする際に、コメント欄に`fix #番号`のようにissue番号を記載してください
 これによりプルリクがissueと紐付けられます。
+
 <img src="https://i.gyazo.com/9f177ba25bdf4ef7a3a1640930913822.png" alt="Image from Gyazo" width="600"/>
 
 ※デフォルトブランチにプルリクをした場合、マージされるとissueが自動的にクローズされる機能があります。
