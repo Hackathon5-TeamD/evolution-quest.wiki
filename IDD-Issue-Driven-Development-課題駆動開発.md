@@ -57,8 +57,10 @@ issue画面の右メニュー
 
 
 ### 【重要】PullRequest時に
-プルリクをする際に、コメント欄に`fix #番号`のようにissue番号を記載してください
+プルリクをする際に、コメント欄に`fix #issue番号`のようにissue番号を記載してください
 これによりプルリクがissueと紐付けられます。
+
+また、タイトルにも「#issuenumber なんとかかんとか」のようにissue番号を振っていただけると管理しやすいとのことです。
 
 <img src="https://i.gyazo.com/9f177ba25bdf4ef7a3a1640930913822.png" alt="Image from Gyazo" width="600"/>
 
