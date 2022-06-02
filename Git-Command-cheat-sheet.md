@@ -1,5 +1,5 @@
 毎回忘れるのでメモ
-
+## マージしてもらった後のブランチ削除
 ```bash
 # リモートブランチ削除ッ
 git push --delete origin branch_name
