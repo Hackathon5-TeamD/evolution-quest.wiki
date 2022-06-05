@@ -27,27 +27,3 @@ false
 ```
 
 これはTrueにしていてもメリットがほぼ無い気がします。
-
-## Gitの機能でパーミッションが強制的に変更されてしまう件
-
-対策としてはWindows側で
-`git config core.filemode false`
-コマンドを打ってこの機能を無効にする模様
-
-## ウソでしたｗ
-上記のfilemodeはパーミッションの変更を検知するもので根本的解決に至りません
-したがってもとに戻しておいてください
-
-`git config core.filemode true`
-
-### gitでパーミッションが変わる原因
-linux環境で作成したシェルスクリプト（755）をwindowsでいじると発生(644)する模様
-
-https://qiita.com/kakiuchis/items/ae33adb0bbd98d258432
-
-Windowsさんさぁ…ｗ
-
-こちらのコマンドでインデックス(add)されたファイルに実行権限を付与できます（755）
-`git update-index --add --chmod=+x file.name`
-
-あとはcommitしてpushすればシェルスクリプトファイルのパーミッション変更はされないはず
