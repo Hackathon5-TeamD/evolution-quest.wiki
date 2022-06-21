@@ -3,7 +3,7 @@ http://localhost:5001/
 ただのHello worldプレースホルダ
 削除可能
 
-※以下は
+※以下はprefixで統一した方がいいやも
 
 ## terminologie.py
 http://localhost:5001/terminologie/
