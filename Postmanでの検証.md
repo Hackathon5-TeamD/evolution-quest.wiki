@@ -56,7 +56,7 @@ http://localhost:5001/person/protected
 
 https://cdn.discordapp.com/attachments/970441472421797898/988853094353866772/59acd49b69097d895a8fe0b7d94ed066.png
 
-AuthorizedのところでBearer Tokenを選択しtokenのところにJWTをはりつけてください。（””の中身全部）
+AuthorizationのところでBearer Tokenを選択しtokenのところにJWTをはりつけてください。（””の中身全部）
 
 ```
 {
